@@ -1,0 +1,93 @@
+body {
+  background-color: #f6f9fc;
+  font-family: 'Lora', serif;
+  font-size: 17px;
+  color: #575F7D;
+  margin: 0;
+}
+
+/* CONTAINER */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* CARDS */
+.card-white {
+  background: white;
+  padding: 40px;
+  margin: 20px 0;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* IMAGE */
+.img-circle {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* TITLES */
+h1 {
+  font-size: 32px;
+  color: #FF69B4;
+  font-family: 'Roboto', sans-serif;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: lighter;
+  color: #6B72E1;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: #6B72E1;
+  font-weight: bold;
+}
+
+a:hover {
+  color: black;
+}
+
+/* BUTTON */
+.btn-blue {
+  background-color: #6B72E1;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* LIST INLINE */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+  .container { width: 700px; }
+}
+
+@media (max-width: 720px) {
+  .container { width: 500px; }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 90%;
+  }
+
+  h1 { font-size: 26px; }
+  h2 { font-size: 18px; }
+}
